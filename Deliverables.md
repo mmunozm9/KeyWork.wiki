@@ -1,1 +1,1 @@
-1.
+Deliverables for each week
