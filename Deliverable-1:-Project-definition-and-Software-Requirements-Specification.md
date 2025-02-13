@@ -1,19 +1,92 @@
-# Deliverable 1: Project definition and software Requirements Specification
-# 1. Introduction
-Hola como estan
+# Deliverable 1
+# KeyWork Wiki  
 
-## 1.1 Purpouse 
+## 1. Introduction  
+KeyWork is a web application designed to bridge the gap between traditional paper-based resumes and digital recruitment solutions. It provides an efficient way for employers to manage resumes and for applicants to digitize and optimize their job applications.  
 
-## 1.2 Scope
-## 1.3 Product Overview 
-### 1.3.1 Product Perspective
-### 1.3.2 Product Functions 
-### 1.3.3 User Characteristics 
+### 1.1 Purpose  
+The purpose of KeyWork is to simplify and enhance the resume submission process by integrating physical and digital CVs into a single streamlined system. This platform allows users to:  
+- Upload their CVs through a **Collection Point**.  
+- Convert physical resumes into a **digital format** via scanning technology.  
+- Record their resumes using **voice input** for automatic keyword extraction.  
+- Enable **employers** to search and filter candidates based on extracted keywords and structured CV data.  
+
+### 1.2 Scope  
+KeyWork will serve as a **centralized system** for CV submission, processing, and employer search functionalities. The system will:  
+- Support **physical resume scanning** at designated collection points.  
+- Implement **AI-driven keyword extraction** to categorize applicants.  
+- Allow **voice-based resume creation** using predefined questions.  
+- Provide **secure storage and retrieval** of digitized resumes.  
+- Offer **search and filtering features** for employers to find suitable candidates.  
+- Integrate with **ATS (Applicant Tracking Systems)** used by companies.  
+
+## 1.3 Product Overview  
+
+### 1.3.1 Product Perspective  
+KeyWork integrates modern AI technologies to enhance traditional resume submission and management. Unlike conventional job platforms, which primarily rely on manual input and document uploads, KeyWork introduces **automated digitization** and **voice-based resume generation**, offering a seamless bridge between physical and digital CVs.  
+
+KeyWork will be developed using **Django (Python)** as the backend framework, ensuring scalability and robustness. The platform will leverage **OCR (Optical Character Recognition)** for resume scanning and **Speech-to-Text AI** for voice-based CV creation.  
+
+### 1.3.2 Product Functions  
+KeyWork provides the following core functionalities:  
+- **CV Upload & Digitization** – Candidates can upload or drop off their resumes at collection points for automated processing.  
+- **Voice-Based Resume Creation** – Candidates can generate structured CVs through a guided voice interview.  
+- **AI-Driven Keyword Extraction** – The system automatically extracts relevant keywords from CVs and categorizes candidates accordingly.  
+- **Employer Search & Filtering** – Employers can search for candidates based on extracted skills and experience.  
+- **ATS Integration** – Companies can integrate KeyWork with their Applicant Tracking Systems (ATS) for a seamless hiring process.  
+- **Candidate Notifications** – Candidates receive updates when an employer views their profile.  
+
+### 1.3.3 User Characteristics  
+KeyWork targets two primary user groups:  
+
+#### **Job Seekers (Candidates)**  
+- May have limited access to digital tools or prefer traditional paper CVs.  
+- May struggle with structuring their resumes properly.  
+- Need an easy, guided process to create or digitize their resumes.  
+
+#### **Employers & Recruiters**  
+- Need a **quick and efficient** way to filter and shortlist candidates.  
+- Require structured resumes for easy evaluation.  
+- May already use **ATS (Applicant Tracking Systems)** for recruitment and require integration.  
+
+KeyWork is designed to **reduce hiring friction** and **increase accessibility** for both job seekers and employers by merging traditional and digital application methods.  
 ## 1.4 Definitions 
 # 2. References 
 # 3. Specific Requirements
 ## 3.1 External Interfaces 
 ## 3.2 Functions 
+
+## App Collection Point
+- **FR01:** The Collection Point shall allow users to upload CVs.
+- **FR02:** The Home Page shall display the available CV upload options.
+- **FR03:** If the user prefers the digitized CV option, the Collection Point shall verify whether the CV is already digitized.
+- **FR04:** If the CV is not digitized, the Collection Point shall digitize it automatically.
+- **FR05:** If the user prefers to record their CV via voice input, the Collection Point shall provide basic questions for the user to respond to.
+- **FR06:** The Collection Point shall show a success message when a CV is uploaded correctly.
+- **FR07:** The Collection Point shall allow users to preview their uploaded CVs before submission.
+
+## App 📂 CV Management & AI Processing
+- **FR08:** The AI system shall extract keywords from the CVs and categorize candidates based on relevant skills.
+- **FR09:** The system shall store all digitized CVs securely in the database.
+- **FR10:** If the user's CV is already digitized, the Collection Point shall allow them to download it.
+- **FR11:** Candidates shall be able to update or delete their uploaded CVs.
+- **FR12:** Employers shall be able to search and filter candidates based on extracted keywords.
+- **FR13:** The platform shall notify candidates when an employer views their CV.
+
+## App 🤖 AI-Powered Enhancements (Optional / Could Features)
+- **FR14:** Employers could receive AI-generated candidate recommendations based on job postings.
+- **FR15:** Candidates could have the option to add a short introductory video along with their CV.
+- **FR16:** The system could support multi-language CV processing and keyword extraction.
+- **FR17:** The AI system could validate CVs for missing or incorrect information and suggest improvements.
+
+## App 🔗 Integrations & Security
+- **FR18:** The platform should enable integration with ATS (Applicant Tracking System) tools used by companies.
+- **FR19:** The system shall implement user authentication and authorization to protect sensitive CV data.
+- **FR20:** Employers shall have controlled access to candidate profiles to ensure data privacy compliance.
+
+
+
+
 ## 3.3 Usability Requirements 
 ## 3.4 Performance Requirements
 ## 3.5 Logical Database Requirements 
