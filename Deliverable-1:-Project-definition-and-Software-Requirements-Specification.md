@@ -39,19 +39,28 @@ KeyWork provides the following core functionalities:
 ### 1.3.3 User Characteristics  
 KeyWork targets two primary user groups:  
 
-#### **Job Seekers (Candidates)**  
+##### **Job Seekers (Candidates)**  
 - May have limited access to digital tools or prefer traditional paper CVs.  
 - May struggle with structuring their resumes properly.  
 - Need an easy, guided process to create or digitize their resumes.  
 
-#### **Employers & Recruiters**  
+##### **Employers & Recruiters**  
 - Need a **quick and efficient** way to filter and shortlist candidates.  
 - Require structured resumes for easy evaluation.  
 - May already use **ATS (Applicant Tracking Systems)** for recruitment and require integration.  
 
 KeyWork is designed to **reduce hiring friction** and **increase accessibility** for both job seekers and employers by merging traditional and digital application methods.  
 ## 1.4 Definitions 
+- OCR (Optical Character Recognition): Technology used to extract text from scanned images.
+
+- ATS (Applicant Tracking System): Software used by employers to manage recruitment.
+
+- Keyword Extraction: AI-based method to identify relevant terms from resumes.
 # 2. References 
+- [Django 5.1.6](https://docs.djangoproject.com/en/5.1/releases/5.1.6/)
+- [Python 3.12.4](https://www.python.org/downloads/release/python-3124/)
+- [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
+
 # 3. Specific Requirements
 ## 3.1 External Interfaces 
 ## 3.2 Functions 
