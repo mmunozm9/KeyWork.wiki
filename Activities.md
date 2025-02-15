@@ -1,4 +1,8 @@
 ## 1. Team members
+* Esteban Molina Mejía
+* Carlos Arturo Dias
+* Mariana Muñoz Medina
+
 
 ## 2. Product vision board 
 
