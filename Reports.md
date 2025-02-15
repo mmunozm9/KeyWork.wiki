@@ -1,6 +1,6 @@
 # 1. Weekly Meetings
 
-## i. Weekly 1: 2024-01-30  
+###  i. Weekly 1: 2024-01-30  
 ## ii. Weekly 2: 2024-02-07  
 ## iii. Weekly 3: 2024-02-12  
 ## iv. Weekly 4: 2024-02-22  
