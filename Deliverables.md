@@ -1,11 +1,11 @@
 # Deliverable 1: Project definition and Software Requirements Specification
 
-**KeyWork Wiki  **
+**KeyWork Wiki**
 
-**1. Introduction  **
+**1.Introduction**
 KeyWork is a web application designed to bridge the gap between traditional paper-based resumes and digital recruitment solutions. It provides an efficient way for employers to manage resumes and for applicants to digitize and optimize their job applications.  
 
-**1.1 Purpose ** 
+**1.1 Purpose** 
 The purpose of KeyWork is to simplify and enhance the resume submission process by integrating physical and digital CVs into a single streamlined system. This platform allows users to:  
 - Upload their CVs through a **Collection Point**.  
 - Convert physical resumes into a **digital format** via scanning technology.  
