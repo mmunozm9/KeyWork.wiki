@@ -16,7 +16,8 @@
 ## xiv. Weekly 14: 2024-05-07  
 ## xv. Weekly 15: 2024-05-14  
 
-###  2. Retrospective  
+# 2. Retrospective  
+
 ## i. Retrospective 1  
 ## ii. Retrospective 2  
 ## iii. Retrospective 3  
