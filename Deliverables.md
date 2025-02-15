@@ -1,4 +1,4 @@
-# Deliverable 1: Project definition and Software Requirements Specification
+1. # Deliverable 1: Project definition and Software Requirements Specification
 
 **KeyWork Wiki  **
 
@@ -104,9 +104,8 @@ KeyWork is designed to **reduce hiring friction** and **increase accessibility**
 **3.4 Performance Requirements**
 **3.5 Logical Database Requirements **
 **3.6 Design Constraints **
-
-# Deliverable 1: Project definition and Software Requirements Specification  
-# Deliverable 2: Solution design and Functionality preview  
-# Deliverable 3: MVP  
-# Deliverable 4: MVP + Documentation 
+ 
+2. # Deliverable 2: Solution design and Functionality preview  
+3. # Deliverable 3: MVP  
+4. # Deliverable 4: MVP + Documentation 
 
