@@ -1,5 +1,3 @@
-# Deliverable 1: Project definition and Software Requirements Specification
-
 KeyWork Wiki
 
 # 1. Introduction
