@@ -102,9 +102,12 @@ KeyWork is designed to **reduce hiring friction** and **increase accessibility**
 
 
 **3.3 Usability Requirements**
+
 **3.4 Performance Requirements**
-**3.5 Logical Database Requirements **
-**3.6 Design Constraints **
+
+**3.5 Logical Database Requirements**
+
+**3.6 Design Constraints**
  
  # Deliverable 2: Solution design and Functionality preview  
  # Deliverable 3: MVP  
