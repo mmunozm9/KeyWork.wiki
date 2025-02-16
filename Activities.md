@@ -34,6 +34,7 @@ Our initial objective is to provide a free solution that allows individuals to e
 ## 5. Functional Requirements
 
 ## 6. Domain Model
+![image](https://github.com/user-attachments/assets/a89223b5-d646-481b-9fb6-9b148ae39d98)
 
 ## 7. Elevator Pitch
 
