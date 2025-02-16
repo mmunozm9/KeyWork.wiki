@@ -1,18 +1,18 @@
 # Deliverable 1: Project definition and Software Requirements Specification
 
-**KeyWork Wiki**
+KeyWork Wiki
 
-**1. Introduction**
+# 1. Introduction
 KeyWork is a web application designed to bridge the gap between traditional paper-based resumes and digital recruitment solutions. It provides an efficient way for employers to manage resumes and for applicants to digitize and optimize their job applications.  
 
-**1.1 Purpose** 
+## 1.1 Purpose
 The purpose of KeyWork is to simplify and enhance the resume submission process by integrating physical and digital CVs into a single streamlined system. This platform allows users to:  
 - Upload their CVs through a **Collection Point**.  
 - Convert physical resumes into a **digital format** via scanning technology.  
 - Record their resumes using **voice input** for automatic keyword extraction.  
 - Enable **employers** to search and filter candidates based on extracted keywords and structured CV data.  
 
-**1.2 Scope** 
+## 1.2 Scope
 KeyWork will serve as a **centralized system** for CV submission, processing, and employer search functionalities. The system will:  
 - Support **physical resume scanning** at designated collection points.  
 - Implement **AI-driven keyword extraction** to categorize applicants.  
@@ -21,15 +21,15 @@ KeyWork will serve as a **centralized system** for CV submission, processing, an
 - Offer **search and filtering features** for employers to find suitable candidates.  
 - Integrate with **ATS (Applicant Tracking Systems)** used by companies.  
 
-**1.3 Product Overview**
+## 1.3 Product Overview
 
-**1.3.1 Product Perspective**
+### 1.3.1 Product Perspective
  
 KeyWork integrates modern AI technologies to enhance traditional resume submission and management. Unlike conventional job platforms, which primarily rely on manual input and document uploads, KeyWork introduces **automated digitization** and **voice-based resume generation**, offering a seamless bridge between physical and digital CVs.  
 
 KeyWork will be developed using **Django (Python)** as the backend framework, ensuring scalability and robustness. The platform will leverage **OCR (Optical Character Recognition)** for resume scanning and **Speech-to-Text AI** for voice-based CV creation.  
 
-**1.3.2 Product Functions**
+### 1.3.2 Product Functions
 KeyWork provides the following core functionalities:  
 - **CV Upload & Digitization** – Candidates can upload or drop off their resumes at collection points for automated processing.  
 - **Voice-Based Resume Creation** – Candidates can generate structured CVs through a guided voice interview.  
@@ -38,7 +38,7 @@ KeyWork provides the following core functionalities:
 - **ATS Integration** – Companies can integrate KeyWork with their Applicant Tracking Systems (ATS) for a seamless hiring process.  
 - **Candidate Notifications** – Candidates receive updates when an employer views their profile.  
 
-**1.3.3 User Characteristics**
+### 1.3.3 User Characteristics
 
 KeyWork targets two primary user groups:  
 
@@ -54,23 +54,23 @@ KeyWork targets two primary user groups:
 
 KeyWork is designed to **reduce hiring friction** and **increase accessibility** for both job seekers and employers by merging traditional and digital application methods.  
 
-**1.4 Definitions**
+### 1.4 Definitions
 - OCR (Optical Character Recognition): Technology used to extract text from scanned images.
 
 - ATS (Applicant Tracking System): Software used by employers to manage recruitment.
 
 - Keyword Extraction: AI-based method to identify relevant terms from resumes.
 
-**2. References**
+# 2. References
 - [Django 5.1.6](https://docs.djangoproject.com/en/5.1/releases/5.1.6/)
 - [Python 3.12.4](https://www.python.org/downloads/release/python-3124/)
 - [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
-**3. Specific Requirements**
+# 3. Specific Requirements
 
-**3.1 External Interfaces**
+## 3.1 External Interfaces
 
-**3.2 Functions **
+## 3.2 Functions **
 
 **App Collection Point**
 - **FR01:** The Collection Point shall allow users to upload CVs.
@@ -101,15 +101,13 @@ KeyWork is designed to **reduce hiring friction** and **increase accessibility**
 - **FR20:** Employers shall have controlled access to candidate profiles to ensure data privacy compliance.
 
 
-**3.3 Usability Requirements**
+## 3.3 Usability Requirements
 
-**3.4 Performance Requirements**
+## 3.4 Performance Requirements
 
-**3.5 Logical Database Requirements**
+## 3.5 Logical Database Requirements
 
-**3.6 Design Constraints**
+## 3.6 Design Constraints
  
- # Deliverable 2: Solution design and Functionality preview  
- # Deliverable 3: MVP  
- # Deliverable 4: MVP + Documentation 
+
 
