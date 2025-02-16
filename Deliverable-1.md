@@ -101,11 +101,30 @@ KeyWork is designed to **reduce hiring friction** and **increase accessibility**
 
 ## 3.3 Usability Requirements
 
+- **US-01:** The web app shall provide a simple and intuitive interface for applicants to submit physical or digital resumes with minimal steps.
+
+- **US-02:** The web app shall accurately scan and categorize physical resumes using OCR technology.
+
+- **US-03:** The web app shall support voice input for structured resume creation with real-time speech-to-text conversion.
+
 ## 3.4 Performance Requirements
+
+- **PR-01: ** The web app shall process and digitize a scanned resume within 5 seconds.
+
+- **PR-02: ** The voice-to-text feature shall convert and display the transcribed text with less than a 15-second delay after input.
+
+- **PR-03: ** The web app shall support simultaneous resume processing for at least 3 users concurrently without performance degradation.
+
+- **PR-04: ** The web app shall load the main dashboard within 3 seconds on a stable internet connection.
 
 ## 3.5 Logical Database Requirements
 
+- **LDB-01:**  The database shall store and manage both physical and digital resumes, ensuring each resume has a unique identifier for tracking.
+
+- **LDB-02:** The database shall maintain a relational structure with normalized tables (at least 3NF) to ensure data integrity and minimize redundancy.
+
+- **LDB-03:** The database shall store user profiles with personal information, education, work experience, and skills, ensuring structured and efficient retrieval.
+
 ## 3.6 Design Constraints
- 
 
-
+KeyWork is a project designed as a web application, it shall be designed with a mobile-first approach, ensuring full functionality on smartphones. The development will prioritize the use of accessible tools and technologies, focusing on frameworks and libraries with extensive documentation and community support to facilitate implementation and maintenance. The system shall integrate existing OCR and speech-to-text services, avoiding the need to develop these functionalities from scratch to optimize time and resources. Additionally, the architecture shall be modular and cost-effective, allowing for future improvements without compromising system stability or requiring advanced infrastructure. Given the resource limitations, data storage shall rely on local databases or free services, ensuring efficient information management. The project will prioritize core functionalities, avoiding overly complex implementations that do not directly contribute to the primary objectives of the system, with additional features considered only once the essential components are fully operational.
