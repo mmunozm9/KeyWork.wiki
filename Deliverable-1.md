@@ -60,15 +60,102 @@ KeyWork is designed to **reduce hiring friction** and **increase accessibility**
 - Keyword Extraction: AI-based method to identify relevant terms from resumes.
 
 # 2. References
+### Software References
+- Backend:
+
 - [Django 5.1.6](https://docs.djangoproject.com/en/5.1/releases/5.1.6/)
 - [Python 3.12.4](https://www.python.org/downloads/release/python-3124/)
-- [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
+## Frontend:
+
+- [HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
+- [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+- [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
+## APIs y Servicios Externos:
+
+- [Whisper API](https://openai.com/index/whisper/)
+- [Tesseract OCR](https://pypi.org/project/pytesseract/) 
+- [OpenCV](https://docs.opencv.org/4.x/index.html)
+
+## Infraestructura y DevOps:
+
+- [Git y GitHub](https://github.com)
+
+
+
+ 
 # 3. Specific Requirements
 
 ## 3.1 External Interfaces
+1. **User Authentication API**
+- **Purpose:** Verify user credentials and manage session tokens.
+- **Input:** Email and password via login form.
+- **Output:** Authentication token or error message.
+- **Validation:** Minimum 8 characters, 1 uppercase, 1 special character.
+- **Timing:** ≤ 2s for 95% of requests.
+- **Data Format:** JSON (bcrypt encrypted passwords, JWT tokens).
+- **Errors:** 401 Unauthorized for failed authentication.
 
-## 3.2 Functions **
+2. **User Management Interface**
+- **Purpose:** Manage user accounts (create, update, delete).
+- **Input:** User details (name, email, role, status) from admin dashboard.
+- **Output:** Confirmation message or error.
+- **Validation:** Name ≤ 50 characters, valid email format.
+- **Timing:** ≤ 3s.
+- **Data Format:** JSON.
+- **Errors:** 400 Bad Request for validation failures.
+
+3. **Task Management API**
+- **Purpose:** Handle task operations (create, modify, delete).
+- **Input:** Task details (name, description, due date, priority).
+- **Output:** Confirmation or validation error.
+- **Validation:** Date ≤ 2 years in future; priority: low, medium, high.
+- **Timing:** ≤ 2s.
+- **Data Format:** JSON (ISO 8601 timestamps).
+- **Errors:** 400 Bad Request for invalid inputs.
+
+4. **Notification System Interface**
+- **Purpose:** Send real-time notifications.
+- **Input:** Events from task module and user settings.
+- **Output:** Email, push, and in-app alerts.
+- **Timing:** ≤ 5s.
+- **Data Format:** JSON (FCM standards for push notifications).
+- **Errors:** 500 Internal Server Error for delivery issues.
+
+5. **Reporting and Analytics Module**
+- **Purpose:** Generate system usage and performance reports.
+- **Input:** Task statuses, timestamps, activity logs.
+- **Output:** PDF/CSV reports.
+- **Timing:** ≤ 5s for ≤ 100,000 records.
+- **Data Format:** SQL query output.
+- **Errors:** 408 Timeout if exceeded.
+
+6. **Third-Party Integrations API**
+- **Purpose:** Integrate with Google Drive, Slack, and email services.
+- **Input:** User credentials and settings.
+- **Output:** Synchronization success or error message.
+- **Timing:** ≤ 3s.
+- **Data Format:** JSON, XML.
+- **Errors:** 403 Forbidden for failed authentication.
+
+7. **Web Application UI**
+- **Purpose:** Provide the primary user interface.
+- **Input:** Form submissions, button clicks, search queries.
+- **Output:** Dynamic web pages and modals.
+- **Timing:** Real-time interaction.
+- **Data Format:** JSON (RESTful API responses).
+- **Errors:** 400 Bad Request for invalid inputs.
+
+8. **Database Interface**
+- **Purpose:** Manage storage and retrieval of system data.
+- **Input:** User actions, API requests, background jobs.
+- **Output:** Structured data responses.
+- **Timing:** ≤ 500ms (standard queries), ≤ 2s (complex queries).
+- **Data Format:** SQL (PostgreSQL).
+- **Errors:** 500 Internal Server Error if query fails.
+
+## 3.2 Functions
 
 **App Collection Point**
 - **FR01:** The Collection Point shall allow users to upload CVs.
