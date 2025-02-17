@@ -77,6 +77,8 @@ KeyWork is designed to **reduce hiring friction** and **increase accessibility**
 - [Whisper API](https://openai.com/index/whisper/)
 - [Tesseract OCR](https://pypi.org/project/pytesseract/) 
 - [OpenCV](https://docs.opencv.org/4.x/index.html)
+- [SendGrid](https://www.twilio.com/docs/sendgrid)
+- [Lever API-ATS](https://hire.lever.co/developer/documentation)
 
 ## Infraestructura y DevOps:
 
@@ -87,7 +89,6 @@ KeyWork is designed to **reduce hiring friction** and **increase accessibility**
  
 # 3. Specific Requirements
 
-## 3.1 External Interfaces
 1. **User Authentication API**
 - **Purpose:** Verify user credentials and manage session tokens.
 - **Input:** Email and password via login form.
@@ -132,12 +133,14 @@ KeyWork is designed to **reduce hiring friction** and **increase accessibility**
 - **Errors:** 408 Timeout if exceeded.
 
 6. **Third-Party Integrations API**
-- **Purpose:** Integrate with Google Drive, Slack, and email services.
-- **Input:** User credentials and settings.
-- **Output:** Synchronization success or error message.
+- **Purpose:** Integrate with external services such as Google Drive, Slack, email services, and Applicant Tracking Systems (ATS).
+- **Input:** User credentials, settings, and ATS-specific data (e.g., candidate profiles, job postings).
+- **Output:** Synchronization success, candidate status updates, or error messages.
 - **Timing:** ≤ 3s.
-- **Data Format:** JSON, XML.
-- **Errors:** 403 Forbidden for failed authentication.
+- **Data Format:** JSON, XML (following industry-standard ATS schemas when applicable).
+- **Authentication:** OAuth 2.0 for ATS integrations.
+- **Errors:** 403 Forbidden for failed authentication; 400 Bad Request for incorrect ATS data format.
+- **Supported ATS Systems:** Greenhouse, Lever, SmartRecruiters, Workable (with potential for more via configuration).
 
 7. **Web Application UI**
 - **Purpose:** Provide the primary user interface.
@@ -154,6 +157,15 @@ KeyWork is designed to **reduce hiring friction** and **increase accessibility**
 - **Timing:** ≤ 500ms (standard queries), ≤ 2s (complex queries).
 - **Data Format:** SQL (PostgreSQL).
 - **Errors:** 500 Internal Server Error if query fails.
+
+9. **OCR Image Processing Interface**
+- **Purpose:** Extract text from images of handwritten or printed resumes.
+- **Input:** Image files (JPG, PNG, PDF) uploaded by users.
+- **Output:** Extracted text in plain text or JSON format.
+- **Validation:** Image resolution ≥ 300 DPI recommended for accuracy.
+- **Timing:** ≤ 5s for images ≤ 2MB.
+- **Data Format:** JSON with extracted fields (name, contact info, skills).
+- **Errors:** 415 Unsupported Media Type for invalid image formats.
 
 ## 3.2 Functions
 
