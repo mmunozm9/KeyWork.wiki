@@ -1,6 +1,6 @@
 ## 1. Team members
 * Esteban Molina Mejía
-* Carlos Arturo Dias
+* Carlos Arturo Diaz
 * Mariana Muñoz Medina
 
 
@@ -46,5 +46,6 @@ KeyWork is the evolution of recruitment, where technology connects talent and op
 
 
 ## 8. High level Diagram 
+![logos drawio](https://github.com/user-attachments/assets/5833e009-3247-4eef-81ef-9636d6192002)
 
 ## 9. UI Kit Activity
